@@ -1,1 +1,1 @@
-Welcome to the dingdang-contrib wiki!
+- [Halt](Shutdown) 关闭操作系统（root用户）
