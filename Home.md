@@ -1,1 +1,1 @@
-- [Halt](Shutdown) 关闭操作系统（root用户）
+- [Halt](Halt) 关闭操作系统（root用户）
